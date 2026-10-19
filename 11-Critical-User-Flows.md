@@ -1,6 +1,4 @@
-
-
-Sơ đồ luồng người dùng thể hiện logic tương tác cốt lõi của ứng dụng QuickAttend cho cả 2 vai trò Giảng viên (Host) và Sinh viên (Guest).
+Luồng người dùng thể hiện logic tương tác cốt lõi của ứng dụng QuickAttend đồng thời cho cả 2 vai trò Giảng viên (Host) và Sinh viên (Guest) được thể hiện theo sơ đồ dưới đây, kèm theo đó là mockup, prototype cơ bản của dự án đính kèm là link Figma.
 
 ---
 
