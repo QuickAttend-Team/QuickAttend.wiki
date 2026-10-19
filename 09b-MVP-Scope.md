@@ -1,5 +1,3 @@
-# 9b. MVP Scope and Prioritization
-
 Để đảm bảo tính khả thi của dự án trong thời gian môn học mà vẫn kiểm chứng hiệu quả giá trị cốt lõi đề xuất, MVP của **QuickAttend** tập trung tối đa vào việc giải quyết bài toán ma sát khi điểm danh cho cả Giảng viên và Sinh viên.
 
 ---
@@ -15,7 +13,7 @@
 
 ---
 
-## 9.2. Xác định phạm vi MVP (MVP Scope Definition)
+## 9.2. Xác định phạm vi MVP
 
 ### 1. Tập Tính năng Tối thiểu Bắt buộc (In-Scope)
 
@@ -36,7 +34,7 @@
 
 ---
 
-### 2. Các Tính năng Chủ động Loại bỏ khỏi MVP (Explicitly Excluded Features)
+### 2. Các Tính năng Chủ động Loại bỏ khỏi MVP
 
 Để tránh phình to phạm vi (scope creep) và đảm bảo chất lượng hoàn thiện đúng thời hạn, các tính năng sau bị loại bỏ khỏi MVP:
 
@@ -59,7 +57,7 @@
 
 ---
 
-## 9.4. Giải trình Lý do Chọn Phạm vi (Scope Justification)
+## 9.4. Giải trình Lý do Chọn Phạm vi
 
 Thay vì xây dựng một hệ thống quản lý lớp học cồng kềnh, MVP của QuickAttend được chủ động thu gọn xung quanh 3 cơ chế cốt lõi: **Mẫu lưu sẵn**, **Bàn giao tạm thời**, và **Xác thực GPS 1 chạm**.
 
