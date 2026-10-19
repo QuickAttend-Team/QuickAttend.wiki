@@ -8,25 +8,25 @@ Welcome to the QuickAttend wiki!
 
 ---
 
-## Danh mục Tài liệu Bắt buộc (Required Project Documentation)
+## Danh mục Tài liệu 
 
-### Phần 1: Khám phá Bài toán & Nghiên cứu (Thành viên 1)
+### Phần 1: Khám phá Bài toán & Nghiên cứu (Ngô Võ Gia Minh)
 1. [[1. Project Direction|01-Project-Direction]]
 2. [[2. Mobile Product Rationale|02-Mobile-Product-Rationale]]
 3. [[4. Evidence Plan|04-Evidence-Plan]]
 4. [[5. User and Market Research|05-User-and-Market-Research]]
 5. [[6. Existing Solutions and Alternatives|06-Existing-Solutions-and-Alternatives]]
 
-### Phần 2: Chiến lược Sản phẩm & Mô hình Kinh doanh (Thành viên 2)
+### Phần 2: Chiến lược Sản phẩm & Mô hình Kinh doanh (Nguyễn Huỳnh Tấn Phát)
 6. [[3. Critical Assumptions|03-Critical-Assumptions]]
 7. [[7. Evidence Evaluation and Product Decisions|07-Evidence-Evaluation-and-Product-Decisions]]
 8. [[8. Business Canvas (3x3)|08-Business-Canvas]]
 
-### Phần 3: Phạm vi MVP & Thiết kế Luồng (Thành viên 3)
+### Phần 3: Phạm vi MVP & Thiết kế Luồng (Lâm Chí Nguyên)
 9. [[9a. Impact-Effort Matrix|09a-Impact-Effort-Matrix]]
 10. [[9b. MVP Scope and Prioritization|09b-MVP-Scope]]
 11. [[10. User Stories|10-User-Stories]]
 12. [[11. Critical User Flows & Wireframe Reference|11-Critical-User-Flows]]
 
-### Phần 4: Quản trị Dự án & Truy vết (Thành viên 4)
+### Phần 4: Quản trị Dự án & Truy vết (Nguyễn Hồng Thiện Nhân)
 13. [[12. Project Plan & Traceability Matrix|12-Project-Plan-and-Traceability]]
