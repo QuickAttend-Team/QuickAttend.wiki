@@ -1,6 +1,4 @@
-# 10. User Stories
-
-Dưới đây là danh sách User Stories chi tiết đại diện cho các tính năng thuộc phạm vi MVP của QuickAttend, được viết theo đúng chuẩn `As a [user], I want to [goal], so that [value]`.
+Dưới đây là danh sách User Stories chi tiết đại diện cho các tính năng thuộc phạm vi MVP của QuickAttend, nhóm đã ghi lại theo dạng `As a [user], I want to [goal], so that [value]` như sau.
 
 ---
 
