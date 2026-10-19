@@ -1,5 +1,5 @@
 Welcome to the QuickAttend wiki!
-# Tài liệu Dự án QuickAttend - Nhóm Tứ Trụ (Assignment 1)
+# Tài liệu Dự án QuickAttend - Nhóm Tứ Trụ CO3043 (Assignment 1)
 
 ## Liên kết nhanh (Quick Links)
 * **GitHub Organization:** [Dán link Org của nhóm vào đây]
