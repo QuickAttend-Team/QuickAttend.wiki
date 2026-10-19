@@ -13,5 +13,5 @@
 
 ## 💡 Phân tích & Đánh giá
 
-1. **Quick Wins & Major Projects:** Nhóm tập trung tối đa nguồn lực phát triển cho các tính năng thuộc 2 nhóm này vì chúng trực tiếp giải quyết bài toán ma sát thời gian khi điểm danh[cite: 1, 2].
-2. **Thankless Tasks & Fill-Ins:** Chủ động loại bỏ các tính năng gây phình to phạm vi (như Chat, FaceID, LMS Sync) để đảm bảo ứng dụng có thể hoàn thiện và kiểm thử thực tế đúng tiến độ môn học[cite: 5].
+1. **Quick Wins & Major Projects:** Nhóm tập trung tối đa nguồn lực phát triển cho các tính năng thuộc 2 nhóm này vì chúng trực tiếp giải quyết bài toán ma sát thời gian khi điểm danh.
+2. **Thankless Tasks & Fill-Ins:** Chủ động loại bỏ các tính năng gây phình to phạm vi (như Chat, FaceID, LMS Sync) để đảm bảo ứng dụng có thể hoàn thiện và kiểm thử thực tế đúng tiến độ môn học.
