@@ -7,7 +7,7 @@
 | Nỗ lực \ Tác động | Tác động cao (High Impact) | Tác động thấp (Low Impact) |
 | :--- | :--- | :--- |
 | **Nỗ lực thấp (Low Effort)** | **[QUICK WINS]** <br>• Mẫu điểm danh lưu sẵn<br>• Bắt đầu phiên 1 chạm<br>• Nút điểm danh 1 chạm<br>• Định vị vị trí GPS | **[FILL-INS]** <br>• Tùy chỉnh ảnh đại diện<br>• Xem lịch sử cơ bản |
-| **Nỗ lực cao (High Effort)** | **[MAJOR PROJECTS]** <br>• Bàn giao quyền tạm thời<br>• Khóa/Xác thực thiết bị phần cứng <br>• Nhận diện khuôn mặt (Face ID)<br> | **[THANKLESS TASKS]** <br>• Nhắn tin / Chat nội bộ<br>• Nhận diện khuôn mặt (Face ID)<br>• Báo cáo phân tích nâng cao |
+| **Nỗ lực cao (High Effort)** | **[MAJOR PROJECTS]** <br>• Bàn giao quyền tạm thời<br>• Khóa/Xác thực thiết bị phần cứng <br>• Nhận diện khuôn mặt (Face ID)<br> | **[THANKLESS TASKS]** <br>• Nhắn tin / Chat nội bộ<br>• Báo cáo phân tích nâng cao |
 
 ---
 
