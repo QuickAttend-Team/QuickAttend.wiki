@@ -1,4 +1,4 @@
-# 11. Critical User Flows & Wireframe Reference
+
 
 Sơ đồ luồng người dùng thể hiện logic tương tác cốt lõi của ứng dụng QuickAttend cho cả 2 vai trò Giảng viên (Host) và Sinh viên (Guest).
 
