@@ -1,5 +1,3 @@
-# 9a. Impact-Effort Matrix
-
 Để xác định các tính năng cốt lõi thuộc phạm vi MVP, nhóm đã đánh giá các ý tưởng tính năng dựa trên **Tác động tới người dùng (User Impact)** so với **Nỗ lực phát triển (Development Effort)**.
 
 ---
