@@ -2,7 +2,7 @@ Welcome to the QuickAttend wiki!
 # Tài liệu Dự án QuickAttend - Nhóm Tứ Trụ CO3043 (Assignment 1)
 
 ## Liên kết nhanh (Quick Links)
-* **GitHub Organization:** [Dán link Org của nhóm vào đây]
+* **GitHub Organization:** [[QuickAttend-Team](https://github.com/QuickAttend-Team/QuickAttend)]
 * **GitHub Project Board:** [Dán link Project Board vào đây]
 * **Thư mục Bằng chứng & Khảo sát (Research Evidence):** [Dán link Google Drive/Folder chứa data khảo sát, phỏng vấn]
 
