@@ -3,7 +3,7 @@ Welcome to the QuickAttend wiki!
 
 ## Liên kết nhanh (Quick Links)
 * **GitHub Organization:** [[QuickAttend-Team](https://github.com/QuickAttend-Team/QuickAttend)]
-* **GitHub Project Board:** [Dán link Project Board vào đây]
+* **GitHub Project Board:** [[Project-Board](https://github.com/orgs/QuickAttend-Team/projects/1)]
 * **Thư mục Bằng chứng & Khảo sát (Research Evidence):** [Dán link Google Drive/Folder chứa data khảo sát, phỏng vấn]
 
 ---
