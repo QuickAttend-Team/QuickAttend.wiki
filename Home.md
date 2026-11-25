@@ -44,7 +44,7 @@ Welcome to the QuickAttend Wiki!
 ## 🎨 Assignment 2: Product Design, Prototyping, and Validation
 
 ### 1. Tài liệu Thiết kế & Kiểm thử (Wiki Documentation)
-* Tinh chỉnh sản phẩm & Phạm vi MVP: [Assignment 2: Product Refinement & MVP Alignment] (https://github.com/QuickAttend-Team/QuickAttend/wiki/Assignment-2:-Product-Refinement-&-MVP-Alignment)
+* Tinh chỉnh sản phẩm & Phạm vi MVP: [Assignment 2: Product Refinement & MVP Alignment](https://github.com/QuickAttend-Team/QuickAttend/wiki/Assignment-2:-Product-Refinement-&-MVP-Alignment)
 * Kiểm thử người dùng & Cải tiến thiết kế: [Assignment 2: Usability Testing & Design Iterations](DÁN_URL_VỪA_COPY)
 ### 2. Sản phẩm Bàn giao Công khai (Public Deliverables)
 * **Figma Design System & Interactive Prototype:** *(Cập nhật link Figma lúc 23h15)*
