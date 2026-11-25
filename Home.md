@@ -7,7 +7,22 @@ Welcome to the QuickAttend wiki!
 * **Thư mục Bằng chứng & Khảo sát (Research Evidence):** [[Research Evidence](https://drive.google.com/drive/folders/1QSY0qSVTBalwMQahPfqq83mn_9nN1OaH?usp=drive_link)]
 
 ---
+---
 
+## 🚀 Assignment 2: Product Design, Prototyping, and Validation
+
+### 🔗 Liên kết Sản phẩm Bàn giao (Deliverables)
+* **Figma Design System & Interactive Prototype:** *(Dán Link Figma của Gia Minh lúc 23h15)*
+* **Behance Product Design Case Study:** *(Dán Link Behance của bạn lúc 23h25)*
+* **Public Product Landing Page:** *(Dán Link Web của Chí Nguyên lúc 23h25)*
+
+### 📑 Tài liệu Thiết kế & Kiểm thử (Assignment 2 Documentation)
+1. [[Assignment 2: Product Refinement & MVP Alignment|Assignment-2:-Product-Refinement-&-MVP-Alignment]] *(hoặc dán thẳng URL trang Wiki vừa tạo)*
+2. [[Assignment 2: Usability Testing & Design Iterations|Assignment-2:-Usability-Testing-and-Design-Iterations]] *(hoặc dán thẳng URL trang Wiki vừa tạo)*
+
+---
+
+## 📚 Danh mục Tài liệu (Assignment 1 - Product Discovery)
 ## Danh mục Tài liệu 
 
 ### Phần 1: Khám phá Bài toán & Nghiên cứu (Ngô Võ Gia Minh)
