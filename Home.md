@@ -51,4 +51,4 @@ Welcome to the QuickAttend Wiki!
   * File thiết kế & Design System: [QuickAttend Figma Design](https://www.figma.com/design/8xurgCtCj8ft46yGnAIMkU/QuickAttend?node-id=3-2&t=r6Ef1HPTwtUJetCK-1)
   * Chạy thử Prototype tương tác: [QuickAttend - Main Feature Prototype](https://www.figma.com/proto/8xurgCtCj8ft46yGnAIMkU/QuickAttend?node-id=3-365&p=f&t=SxWYwvveouxwpJ6b-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A365&show-proto-sidebar=1)
 * **Behance Product Design Case Study:** [QuickAttend Case Study on Behance](https://www.behance.net/gallery/259027739/QuickAttend-Dim-danh-mt-chm)
-* **Public Product Landing Page:** [QuickAttend Landing Page](DÁN_LINK_WEB_CỦA_NGUYÊN_VÀO_ĐÂY)
+* **Public Product Landing Page:** [QuickAttend Landing Page](https://quickattend-landing3.vercel.app/)
