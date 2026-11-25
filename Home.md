@@ -44,7 +44,7 @@ Welcome to the QuickAttend Wiki!
 ## 🎨 Assignment 2: Product Design, Prototyping, and Validation
 
 ### 1. Tài liệu Thiết kế & Kiểm thử (Wiki Documentation)
-* **Tinh chỉnh sản phẩm & Phạm vi MVP:** [[Assignment 2: Product Refinement & MVP Alignment]] 
+* **Tinh chỉnh sản phẩm & Phạm vi MVP: [Assignment 2: Product Refinement & MVP Alignment](DÁN_URL_VỪA_COPY)
 * **Kiểm thử người dùng & Cải tiến thiết kế:** [[Assignment 2: Usability Testing & Design Iterations]]
 
 ### 2. Sản phẩm Bàn giao Công khai (Public Deliverables)
