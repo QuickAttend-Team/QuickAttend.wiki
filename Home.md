@@ -47,6 +47,8 @@ Welcome to the QuickAttend Wiki!
 * Tinh chỉnh sản phẩm & Phạm vi MVP: [Assignment 2: Product Refinement & MVP Alignment](https://github.com/QuickAttend-Team/QuickAttend/wiki/Assignment-2:-Product-Refinement-&-MVP-Alignment)
 * Kiểm thử người dùng & Cải tiến thiết kế: [Assignment 2: Usability Testing & Design Iterations](https://github.com/QuickAttend-Team/QuickAttend/wiki/Assignment-2:-Usability-Testing-&-Design-Iterations)
 ### 2. Sản phẩm Bàn giao Công khai (Public Deliverables)
-* **Figma Design System & Interactive Prototype:** *(Cập nhật link Figma lúc 23h15)*
-* **Behance Product Design Case Study:** *(Cập nhật link Behance lúc 23h25)*
-* **Public Product Landing Page:** *(Cập nhật link Web Landing Page lúc 23h25)*
+* **Figma Design System & Interactive Prototype:**
+  * File thiết kế & Design System: [QuickAttend Figma Design](https://www.figma.com/design/8xurgCtCj8ft46yGnAIMkU/QuickAttend?node-id=3-2&t=r6Ef1HPTwtUJetCK-1)
+  * Chạy thử Prototype tương tác: [QuickAttend - Main Feature Prototype](https://www.figma.com/proto/8xurgCtCj8ft46yGnAIMkU/QuickAttend?node-id=3-365&p=f&t=SxWYwvveouxwpJ6b-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A365&show-proto-sidebar=1)
+* **Behance Product Design Case Study:** [QuickAttend Case Study on Behance](DÁN_LINK_BEHANCE_VÀO_ĐÂY)
+* **Public Product Landing Page:** [QuickAttend Landing Page](DÁN_LINK_WEB_CỦA_NGUYÊN_VÀO_ĐÂY)
