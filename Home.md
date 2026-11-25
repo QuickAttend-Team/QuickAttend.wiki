@@ -45,8 +45,7 @@ Welcome to the QuickAttend Wiki!
 
 ### 1. Tài liệu Thiết kế & Kiểm thử (Wiki Documentation)
 * **Tinh chỉnh sản phẩm & Phạm vi MVP: [Assignment 2: Product Refinement & MVP Alignment](DÁN_URL_VỪA_COPY)
-* **Kiểm thử người dùng & Cải tiến thiết kế: [Assignment 2: Usability Testing & Design Iterations]
-
+* **Kiểm thử người dùng & Cải tiến thiết kế: [Assignment 2: Product Refinement & MVP Alignment](DÁN_URL_VỪA_COPY)
 ### 2. Sản phẩm Bàn giao Công khai (Public Deliverables)
 * **Figma Design System & Interactive Prototype:** *(Cập nhật link Figma lúc 23h15)*
 * **Behance Product Design Case Study:** *(Cập nhật link Behance lúc 23h25)*
