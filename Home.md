@@ -23,7 +23,6 @@ Welcome to the QuickAttend wiki!
 ---
 
 ## 📚 Danh mục Tài liệu (Assignment 1 - Product Discovery)
-## Danh mục Tài liệu 
 
 ### Phần 1: Khám phá Bài toán & Nghiên cứu (Ngô Võ Gia Minh)
 1. [[1. Project Direction|01-Project-Direction]]
